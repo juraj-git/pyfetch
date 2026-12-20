@@ -8,7 +8,7 @@ Pyfetch is a fastfetch-like terminal app written in Python
 
 ```bash
 mkdir -p ~/.local/bin
-curl -L https://raw.githubusercontent.com/juraj-git/pyfetch/main/pyfetch.py -o ~/.local/bin/pyfetch
+curl -fL 'https://raw.githubusercontent.com/juraj-git/pyfetch/main/pyfetch(1).py' -o ~/.local/bin/pyfetch
 chmod +x ~/.local/bin/pyfetch
 pyfetch
 ```
