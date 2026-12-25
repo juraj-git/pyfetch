@@ -1258,11 +1258,11 @@ ______
     \ \    /_/
      \_\  /_/
 """)
-def _colorize_logo(lines):
-white, cyan, reset = "\033[97m", "\033[96m", "\033[0m"
-return [
-"".join(f"{white}{c}" if c in "67" else f"{cyan}{c}" for c in line) + reset
-for line in lines
+def _colorize_logo(lines): 
+    white, cyan, reset = "\033[97m", "\033[96m", "\033[0m"
+    return [
+         "".join(f"{white}{c}" if c in "67" else f"{cyan}{c}" for c in line) + reset
+         for line in lines
 ]
 
 POP_BIG_COLORED = _colorize_logo(_POP_BIG)
