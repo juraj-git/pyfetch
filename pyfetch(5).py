@@ -310,21 +310,21 @@ def _hilite(lines, spans):
 _UBUNTU_BIG = _lines(r"""
             .-/+oossssoo+/-.
         `:+ssssssssssssssssss+:`
-      -+ssssssssssssssssssyyssss+-
-    .ossssssssssssssssssdMMMNysssso.
-   /ssssssssssshdmmNNmmyNMMMMhssssss/
-  +ssssssssshmydMMMMMMMNddddyssssssss+
- /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/
-.ssssssssdMMMNhsssssssssshNMMMdssssssss.
-+sssshhhyNMMNyssssssssssssyNMMMysssssss+
-ossyNMMMNyMMhsssssssssssssshmmmhssssssso
-ossyNMMMNyMMhsssssssssssssshmmmhssssssso
-+sssshhhyNMMNyssssssssssssyNMMMysssssss+
-.ssssssssdMMMNhsssssssssshNMMMdssssssss.
- /sssssssshNMMMyhhyyyyhdNMMMNhssssssss/
-  +sssssssssdmydMMMMMMMMddddyssssssss+
-   /ssssssssssshdmNNNNmyNMMMMhssssss/
-    .ossssssssssssssssssdMMMNysssso.
+      -+ssssssssssssssssssssssss+-
+    .osssssssssssssssss      sssso.
+   /sssssssssss               ssssss/
+  +sssssssss                 ssssssss+
+ /ssssssss                    ssssssss/
+.ssssssss      ssssssssss      ssssssss.
++ssss        sssssssssssss      ssssssss+
+oss         sssssssssssssss     ssssssso
+oss          ssssssssssssss     ssssssso
++ssss         ssssssssssss      sssssss+
+.ssssssss      ssssssssss      ssssssss.
+ /ssssssss                    ssssssss/
+  +sssssssss                  ssssssss+
+   /ssssssssssssssssss        ssssss/
+    .ossssssssssssssssss      sssso.
       -+sssssssssssssssssyyyssss+-
         `:+ssssssssssssssssss+:`
             .-/+oossssoo+/-.
@@ -556,6 +556,39 @@ _CACHY_SMALL = _lines(r"""
        .88888888888888888o
 """)
 
+# ── ZorinOS ─────────────────────────────────────────────────────────────────────
+_ZORIN_BIG = _lines(r"""
+                                                     
+                        .+++++++++++++++++++..                       
+                       .+++++++++++++++++++++.                       
+                      .+++++++++++++++++++++++.                      
+                                                                    
+                  ...................        .....                  
+                  .+++++++++++++++++.       .++++.   
+                 .+++++++++++++++.       ..++++++++.                 
+                .+++++++++++++.        .++++++++++++.              
+                .+++++++++++        ..++++++++++++++.                
+                  .+++++++.       ..++++++++++++++++.    
+                  .+++..        ++++++++++++++++++.                  
+                                                                     
+                                                                     
+                      .+++++++++++++++++++++++.                      
+                       .+++++++++++++++++++++.                       
+                        .+++++++++++++++++++.                        
+""")
+
+_ZORIN_SMALL = _lines(r"""
+            +++++++++ .          
+          .+++++++++++.          
+       
+        +++++++    =++.        
+       .++++++.   .++++++.       
+       . ++.   .++++++++         
+           
+           .+++++++++++.          
+            +++++++++   
+""")
+
 # ── Artix ────────────────────────────────────────────────────────────────────
 _ARTIX_BIG = _lines(r"""
                    '
@@ -689,6 +722,56 @@ __|   __ \
 __________/
 """)
 
+# ── Elementary ─────────────────────────────────────────────────────────────────
+_ELEMENTARY_BIG = _lines(r"""
+                   -%%%%%%%%%%%%%%%%%%-                   
+               .%%%%#                #%%%%.               
+             %%%%          =#%#-         %%%%             
+           %%%        -%%%+    :%%%%        %%%           
+         %%%        %%%           .%%-        %%%         
+       .%%.       %%%               %%=        .%%.       
+      #%%       #%%.                 %%          %%*      
+     *%%       %%%                   %%           %%*     
+    .%%       %%%                    %%            %%.    
+    %%       %%%:                   :%%             %%    
+   =%%       %%%                    %%             :%%-   
+   %%.      %%%.                   %%.            :%%%%   
+   %%       %%%                   %%             #%% %%   
+   %%       %%%                 %%%             %%%  %%   
+   %%       %%%               =%%             .%%+   %%   
+   %%.       %%%            -%%=             %%%    .%%   
+   -%%       %%%.         %%%-             %%%=     %%-   
+    %%        %%%+     #%%%              %%%%       %%    
+    .%%        %%%%.%%%%=             *%%%#        %%.    
+     *%%      .%%%%%%%             %%%%%.         %%*     
+      #%%%%%%%%%%. %%%%%%%%%%%%%%%%%%.           %%*      
+       .%%%*           #%%%%%%%%+              .%%.       
+         %%%                                  %%%         
+           %%%                              %%%           
+             %%%%                        %%%%             
+               .%%%%#                #%%%%.               
+                   -%%%%%%%%%%%%%%%%%%-  
+""")
+
+_ELEMENTARY_SMALL = _lines(r""
+          % % % % % % % % %          
+        %%                 %%        
+      %%     %%%%%%%%%      %%      
+    %%     %%         %%     %%    
+   %%    %%           %      %%   
+  #%    %%           -%       %#  
+  %    %%            %        %%  
+  %    %%           %        % %  
+  %    %%         %%       #%  %  
+  %     %       %%        %%   %  
+  #%    *%*  %%:       .%%    %#  
+   %%   :%%%%       *%%#     %%   
+    %%%%     %%%%%%%        %%    
+      %%                  %%      
+        %%              %%        
+           %%%%%%%%%%%%       
+ """)
+ 
 # ── Manjaro ──────────────────────────────────────────────────────────────────
 _MANJARO_BIG = _lines(r"""
 ██████████████████  ████████
@@ -744,6 +827,54 @@ _ENDEAVOUR_SMALL = _lines(r"""
 -:/+sssssssssssssso+/-
  `-:/++oooooooo+/:-`
 """)
+
+# ── Garuda ──────────────────────────────────────────────────────────────
+_GARUDA_BIG = _lines(r"""
+                                                          
+                               ==++++============---=                 
+                            =====+++++++++=============               
+                          =======++++++++++++*==========              
+                        =========+++++++++*****++++++===-=            
+                     ==========+++++++++@@@@@***++++++++++==          
+                   -===========++++++++++++ @@@@#*++++++++====--      
+                   ==++++++++++++**********#..@@@@@+++++++=======     
+                =====++++++++++++++++++****+++++++++++++++=%======    
+             ========++++++++++++++++++*****+++++++++++++==========-  
+          ============++++++++++++++++++++++++++++++++++===========-- 
+       -- ============++++++++++++++++++++++++++++++============++++=-
+         ========++++++++++++=++--==========+++            +++++++=== 
+       ===========+++++++===+==+-========+==+++                  ==== 
+      ============++++=========+-=========+==++                  ==== 
+    ==============-============+==========++=++                  ==   
+   ============--==============++=======++=++=++                      
+ -- -======---===--============++========++++=++                      
+   --===----==----=============++========+++++=+                      
+  --  ----==------=============++=======++++++++                      
+     --==--------==============++=======++++++++                      
+    -== --------===-======-====++======+++++++++                      
+   =     -------==-======--====++======++++++++                       
+         ------==-=======--====++====+=+++++++                        
+          ----=---======---====++====+=++++++                         
+           ------======----====+++===+++++++                          
+           --   =======----====+++===+++++++                          
+                    == ----====+++===++++                             
+                             ===++===+++             
+""")
+
+_GARUDA_SMALL = _lines(r"""
+                         
+            =+++======      
+         ====+++#**+++=     
+        +++++****.@@@++===  
+     ====+++++++**+++++==== 
+   ====+++++======+    +++==
+  =====+====+=====+       = 
+--==--=-====+===++=         
+  -=---=====+==++++         
+ =  --====-=+==++++         
+    ---==--=====++          
+        = -==+=+            
+""")                        
 
 # ── Alpine ───────────────────────────────────────────────────────────────────
 _ALPINE_BIG = _lines(r"""
@@ -1259,6 +1390,9 @@ LOGOS = {
     "ubuntu": {"colors": ["202"], "big": _UBUNTU_BIG, "small": _UBUNTU_SMALL},
     "debian": {"colors": ["red"], "big": _DEBIAN_BIG, "small": _DEBIAN_SMALL},
     "fedora": {"colors": ["blue", "white"], "big": _FEDORA_BIG, "small": _FEDORA_SMALL},
+    "elementary": {"colors": ["black"], "big": _ELEMENTARY_BIG, "small": _ELEMENTARY_SMALL},
+    "zorin": {"colors": ["bright_cyan"], "big": _ZORIN_BIG, "small": _ZORIN_SMALL},
+    "garuda": {"colors": ["blue"], "big": _GARUDA_BIG, "small": _GARUDA_SMALL},
     "mint": {"colors": ["bright_green"], "big": _MINT_BIG, "small": _MINT_SMALL},
     "gentoo": {"colors": ["bright_magenta"], "big": _GENTOO_BIG, "small": _GENTOO_SMALL},
     "mx-linux": {"colors": ["white"], "big": _MX_BIG, "small": _MX_SMALL},
@@ -1303,12 +1437,15 @@ LOGO_IDS = {
     "debian": "debian", "raspbian": "debian",
     "fedora": "fedora",
     "linuxmint": "mint", "linux-mint": "mint", "mint": "mint", "lmde": "mint",
-    "gentoo": "gentoo",
+    "zorin": "zorin", "zorinos": "zorin", "zorin-os": "zorin",
+    "garuda": "garuda", "garuda": "garuda-linux",
+    "gentoo": "gentoo", "gentoo": "gentoo-linux",
     "mx": "mx-linux", "mx-linux": "mx-linux", "mxlinux": "mx-linux",
     "void": "void",
     "cachyos": "cachyos",
     "artix": "artix",
-    "arch": "arch", "archarm": "arch", "archlinux": "arch", "archhurd": "arch", "garuda": "arch",
+    "elementaryos": "elementary", "elementary": "elementary", "elementary-os": "elementary",
+    "arch": "arch", "archarm": "arch", "archlinux": "arch", "archhurd": "arch",
     "freebsd": "freebsd",
     "nixos": "nixos", "nix": "nixos",
     "opensuse": "opensuse", "opensuse-leap": "opensuse", "opensuse-tumbleweed": "opensuse",
