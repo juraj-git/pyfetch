@@ -928,7 +928,7 @@ _PARABOLA_SMALL = _lines(r"""
 _TRISQUEL_BIG = _lines(r"""
                          ,o$$$o.
                       ,o$$Y"""Y$$b
-    ,o$$$$$$o.       ,$$'   ,   Y$$b
+    ,o$$$$$$o.       ,$$'   ,   $$$$
  ,o$$$$$$$$$$$$o.    :$      b   Y$$.
 ,$$"'      "Y$$$$o.   'b.   ,b  d$$$
 $$'  .d$$$$b  '$$$$o   'Y$$$Y  d$$$'
