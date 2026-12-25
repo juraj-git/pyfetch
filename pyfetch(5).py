@@ -508,9 +508,49 @@ _VOID_SMALL = _lines(r"""
  -_______\
 """)
 
+# ── Slackware ──────────────────────────────────────────────────────────────────
+_SLACK_BIG = _lines(r"""
+                  :::::::::
+            :::::::::::::::::::
+         :::::::::::::::::::::::::
+       ::::::::cllcccccllllllll::::::
+    :::::::::lc               dc:::::::
+   ::::::::cl   clllccllll    oc:::::::::
+  :::::::::o   lc::::::::co   oc::::::::::
+ ::::::::::o    cccclc:::::clcc::::::::::::
+ :::::::::::lc        cclccclc:::::::::::::
+::::::::::::::lcclcc          lc::::::::::::
+::::::::::cclcc:::::lccclc     oc:::::::::::
+::::::::::o    l::::::::::l    lc:::::::::::
+ :::::cll:o     clcllcccll     o:::::::::::
+ :::::occ:o                  clc:::::::::::
+  ::::ocl:ccslclccclclccclclc:::::::::::::
+   :::oclcccccccccccccllllllllllllll:::::
+    ::lcc1lcccccccccccccccccccccccco::::
+      ::::::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::
+           ::::::::::::::::::::::
+                ::::::::::::
+""")
+
+_SLACK_SMALL = _lines(r"""
+   ________
+  /  ______|
+  | |______
+  \______  \
+   ______| |
+| |________/
+|____________
+""")
+def _colorize_slack(lines, blue="\033[94m", reset="\033[0m"):
+    return [
+        "".join(f"{blue}{ch}" if ch != " " else ch for ch in line) + reset
+        for line in lines
+]
+
+SLACK_BIG_COLORED = _colorize_slack(_SLACK_BIG)
+
 # ── CachyOS ──────────────────────────────────────────────────────────────────
-# Art from ascii.rest/cachyos (MIT), which is drawn from the CachyOS logo in
-# Simple Icons (CC0). The small version is the same art scaled down by half.
 _CACHY_BIG = _lines(r"""
                 p8888888888888888888888888888888P
               _p8888888888888888888888888888888P
