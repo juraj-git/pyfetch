@@ -753,7 +753,7 @@ _ELEMENTARY_BIG = _lines(r"""
                    -%%%%%%%%%%%%%%%%%%-  
 """)
 
-_ELEMENTARY_SMALL = _lines(r""
+_ELEMENTARY_SMALL = _lines(r"""
           % % % % % % % % %          
         %%                 %%        
       %%     %%%%%%%%%      %%      
