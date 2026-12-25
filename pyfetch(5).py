@@ -1088,7 +1088,7 @@ _CHIMERA_SMALL = _lines(r"""
 XXXXX I:
 XXX' ,I;
 XX ,f""'.,,,,
-,, I:   ;P"""
+// I:   ;P///
 XX `t...f' jj
 XXX. `"' .XXX
 OOOOOC lXXXXX
