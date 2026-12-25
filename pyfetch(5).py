@@ -774,20 +774,20 @@ _ELEMENTARY_SMALL = _lines(r""
  
 # ── Manjaro ──────────────────────────────────────────────────────────────────
 _MANJARO_BIG = _lines(r"""
-██████████████████  ████████
-██████████████████  ████████
-██████████████████  ████████
-██████████████████  ████████
-████████            ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
-████████  ████████  ████████
+mmmmmmmmmmmmmmmmmm  mmmmmmmm
+mmmmmmmmmmmmmmmmmm  mmmmmmmm
+mmmmmmmmmmmmmmmmmm  mmmmmmmm
+mmmmmmmmmmmmmmmmmm  mmmmmmmm
+mmmmmmmm            mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
+mmmmmmmm  mmmmmmmm  mmmmmmmm
 """)
 
 _MANJARO_SMALL = _lines(r"""
