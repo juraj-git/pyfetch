@@ -763,6 +763,42 @@ __|   __ \
 __________/
 """)
 
+# ── Hyperbola ───────────────────────────────────────────────────────────────────
+_HYPERBOLA_BIG = _lines(r'''
+                                                     
+                                               -     
+                           -:               .--      
+                           --             ----       
+                          :---         -----         
+                          .----------------          
+                           --------------            
+                            ----------.              
+                               :--.                  
+                          -----                      
+                      ------------                   
+                   ----------------                  
+                 -------------------                 
+               ---------------------                 
+             ---------:        -----.                
+            ------.              ----                
+          -----                   ---                
+        :---                       --                
+       --                          --                
+     .:  
+""")
+
+_HYPERBOLA_SMALL = _lines(r'''       
+                      .  
+             -      -:   
+             -------     
+              ---        
+          ------         
+        ---------        
+      ---      --        
+    --          -        
+  -                      
+""")
+
 # ── Elementary ─────────────────────────────────────────────────────────────────
 _ELEMENTARY_BIG = _lines(r"""
                    -%%%%%%%%%%%%%%%%%%-                   
@@ -1444,6 +1480,7 @@ LOGOS = {
     "zorin": {"colors": ["bright_cyan"], "big": _ZORIN_BIG, "small": _ZORIN_SMALL},
     "garuda": {"colors": ["blue"], "big": _GARUDA_BIG, "small": _GARUDA_SMALL},
     "mint": {"colors": ["bright_green"], "big": _MINT_BIG, "small": _MINT_SMALL},
+    "hyperbola": {"colors": ["gray"], "big": _HYPERBOLA_BIG, "small": _HYPERBOLA_SMALL},
     "gentoo": {"colors": ["bright_magenta"], "big": _GENTOO_BIG, "small": _GENTOO_SMALL},
     "mx-linux": {"colors": ["white"], "big": _MX_BIG, "small": _MX_SMALL},
     "void": {"colors": ["green", "bright_black"], "big": _VOID_BIG, "small": _VOID_SMALL},
@@ -1485,7 +1522,7 @@ LOGOS = {
 # Maps os-release ID / ID_LIKE values (and friendly names for --logo) to a logo.
 LOGO_IDS = {
     "ubuntu": "ubuntu", "kubuntu": "ubuntu", "xubuntu": "ubuntu", "lubuntu": "ubuntu", "edubuntu": "ubuntu",
-    "debian": "debian", "raspbian": "debian",
+    "debian": "debian", "raspbian": "debian", "debian-hurd": "debian", "debianhurd": "debian",
     "fedora": "fedora",
     "linuxmint": "mint", "linux-mint": "mint", "mint": "mint", "lmde": "mint",
     "zorin": "zorin", "zorinos": "zorin", "zorin-os": "zorin",
@@ -1496,13 +1533,14 @@ LOGO_IDS = {
     "cachyos": "cachyos",
     "artix": "artix",
     "elementaryos": "elementary", "elementary": "elementary", "elementary-os": "elementary",
-    "arch": "arch", "archarm": "arch", "archlinux": "arch", "archhurd": "arch",
+    "arch": "arch", "archarm": "arch", "archlinux": "arch", "archhurd": "arch", "arch-hurd": "arch",
     "freebsd": "freebsd",
     "nixos": "nixos", "nix": "nixos",
     "opensuse": "opensuse", "opensuse-leap": "opensuse", "opensuse-tumbleweed": "opensuse",
     "opensuse-microos": "opensuse", "suse": "opensuse", "sles": "opensuse",
     "manjaro": "manjaro", "manjaro-arm": "manjaro",
     "endeavouros": "endeavouros", "endeavour": "endeavouros",
+    "hyperbola": "hyperbola", "hyperbola-libre": "hyperbola",
     "slackware": "slackware",
     "alpine": "alpine",
     "rhel": "rhel", "redhat": "rhel", "centos": "rhel", "rocky": "rhel",
