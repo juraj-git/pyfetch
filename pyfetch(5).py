@@ -764,7 +764,7 @@ __________/
 """)
 
 # ── Hyperbola ───────────────────────────────────────────────────────────────────
-_HYPERBOLA_BIG = _lines(r'''
+_HYPERBOLA_BIG = _lines(r"""
                                                      
                                                -     
                            -:               .--      
@@ -787,7 +787,7 @@ _HYPERBOLA_BIG = _lines(r'''
      .:  
 """)
 
-_HYPERBOLA_SMALL = _lines(r'''       
+_HYPERBOLA_SMALL = _lines(r"""    
                       .  
              -      -:   
              -------     
