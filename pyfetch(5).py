@@ -1090,7 +1090,7 @@ XXX' ,I;
 XX ,f    .,,,,
 // I:    P///
 XX `t...f' jj
-XXX. `"' .XXX
+XXX. /// .XXX
 OOOOOC lXXXXX
 """)
 
