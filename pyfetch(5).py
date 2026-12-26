@@ -1344,6 +1344,57 @@ XX `t...f' jj
 XXX. /// .XXX
 OOOOOC lXXXXX
 """)
+_CHIMERA_RESET = "\x1b[0m"
+_CHIMERA_PALETTE = {
+    "tl": (155, 126, 222), # top-left purple
+    "tr": (214, 86, 98), # top-right coral/red
+    "bl": (239, 136, 240), # bottom-left pink/magenta
+    "br": (205, 88, 150), # bottom-right rose
+    "c": (214, 86, 98), # center accent
+}
+
+
+def _colorize_chimera(logo_lines, accent_chars="cCoO0"):
+    if isinstance(logo_lines, str):
+        lines = logo_lines.splitlines()
+        as_str = True
+    else:
+        lines = list(logo_lines)
+        as_str = False
+
+     if not lines:
+        return logo_lines
+
+     h = len(lines)
+     w = max(len(line) for line in lines)
+     colored = []
+
+     for y, line in enumerate(lines):
+         top = y < h / 2
+         row = []
+         for x, ch in enumerate(line):
+            if ch == " ":
+                row.append(ch)
+                continue
+            left = x < w / 2
+            if ch in accent_chars:
+                r, g, b = _CHIMERA_PALETTE["c"]
+            elif top and left:
+                r, g, b = _CHIMERA_PALETTE["tl"]
+            elif top:
+                r, g, b = _CHIMERA_PALETTE["tr"]
+            elif left:
+                r, g, b = _CHIMERA_PALETTE["bl"]
+            else:
+                r, g, b = _CHIMERA_PALETTE["br"]
+            row.append(f"\x1b[38;2;{r};{g};{b}m{ch}{_CHIMERA_RESET}")
+        colored.append("".join(row))
+
+    return "\n".join(colored) if as_str else colored
+
+
+_CHIMERA_BIG_COLOR = _colorize_chimera(_CHIMERA_BIG)
+_CHIMERA_SMALL_COLOR = _colorize_chimera(_CHIMERA_SMALL)
 
 # ── Pop!_OS ──────────────────────────────────────────────────────────────────
 _POP_BIG = _lines(r"""
@@ -1539,7 +1590,7 @@ LOGOS = {
     "alpine": {"colors": ["bright_blue"], "big": _ALPINE_BIG, "small": _ALPINE_SMALL},
     "rhel": {"colors": ["red"], "big": _RHEL_BIG, "small": _RHEL_SMALL},
     "guix": {"colors": ["yellow"], "big": _GUIX_BIG, "small": _GUIX_SMALL},
-    "chimera": {"colors": ["red", "magenta", "pink", "bright_cyan"], "big": _CHIMERA_BIG, "small": _CHIMERA_SMALL},
+    "chimera": {"colors": ["red", "magenta", "pink", "bright_magenta"], "big": _CHIMERA_BIG, "small": _CHIMERA_SMALL},
     "openbsd": {"colors": ["yellow"], "big": _OPENBSD_BIG, "small": _OPENBSD_SMALL},
     "netbsd": {"colors": ["208"], "big": _NETBSD_BIG, "small": _NETBSD_SMALL},
     "parabola": {"colors": ["magenta"], "big": _PARABOLA_BIG, "small": _PARABOLA_SMALL},
