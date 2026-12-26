@@ -1362,7 +1362,7 @@ def _colorize_chimera(logo_lines, accent_chars="cCoO0"):
         lines = list(logo_lines)
         as_str = False
 
-     if not lines:
+    if not lines:
         return logo_lines
 
      h = len(lines)
