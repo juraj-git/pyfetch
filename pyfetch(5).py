@@ -1393,8 +1393,8 @@ def _colorize_chimera(logo_lines, accent_chars="cCoO0"):
     return "\n".join(colored) if as_str else colored<<
 
 
-_CHIMERA_BIG_COLOR = _colorize_chimera(_CHIMERA_BIG)
-_CHIMERA_SMALL_COLOR = _colorize_chimera(_CHIMERA_SMALL)
+_CHIMERA_BIG = _colorize_chimera(_CHIMERA_BIG)
+_CHIMERA_SMALL = _colorize_chimera(_CHIMERA_SMALL)
 
 # ── Pop!_OS ──────────────────────────────────────────────────────────────────
 _POP_BIG = _lines(r"""
