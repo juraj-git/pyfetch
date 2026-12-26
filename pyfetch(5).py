@@ -306,7 +306,7 @@ def _hilite(lines, spans):
     return lines
 
 
-# ── Ubuntu ───────────────────────────────────────────────────────────────────
+# ── Ubuntu ──────────────────────────────────────────────────────────────────
 _UBUNTU_BIG = _lines(r"""
                              ....
               ..,:clooo:  .:looooo:.
@@ -370,7 +370,7 @@ _DEBIAN_SMALL = _lines(r"""
    \.
 """)
 
-# ── Fedora ───────────────────────────────────────────────────────────────────
+# ── Fedora ────────────────────────────────────────────────────────────────
 _FEDORA_BIG = _hilite(_lines(r"""
              .',;::::;,'.
          .';:cccccccccccc:;,.
@@ -473,6 +473,36 @@ _GENTOO_SMALL = _lines(r"""
  /      _/
 (     _-
 \____-
+""")
+# ── Android ─────────────────────────────────────────────────────────────────────
+_ANDROID_BIG = _lines(r"""
+         -o          o-
+          +hydNNNNdyh+
+        +mMMMMMMMMMMMMm+
+      `dMM :NMMMMMMN: MMd`
+      hMMMMMMMMMMMMMMMMMMh
+  ..  yyyyyyyyyyyyyyyyyyyy  ..
+.mMMm`MMMMMMMMMMMMMMMMMMMM`mMMm.
+:MMMM-MMMMMMMMMMMMMMMMMMMM-MMMM:
+:MMMM-MMMMMMMMMMMMMMMMMMMM-MMMM:
+:MMMM-MMMMMMMMMMMMMMMMMMMM-MMMM:
+:MMMM-MMMMMMMMMMMMMMMMMMMM-MMMM:
+-MMMM-MMMMMMMMMMMMMMMMMMMM-MMMM-
+ +yy+ MMMMMMMMMMMMMMMMMMMM +yy+
+      mMMMMMMMMMMMMMMMMMMm
+      `/++MMMMh++hMMMM++/`
+          MMMMo  oMMMM
+          MMMMo  oMMMM
+          oNMm-  -mMNs
+ """)
+
+ANDROID_SMALL = _lines(r"""
+  ;,           ,;
+   ';,.-----.,;'
+  ,'           ',
+ /    O     O    \
+|                 |
+'-----------------'
 """)
 
 # ── Void ─────────────────────────────────────────────────────────────────────
