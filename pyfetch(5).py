@@ -496,7 +496,7 @@ _ANDROID_BIG = _lines(r"""
           oNMm-  -mMNs
  """)
 
-ANDROID_SMALL = _lines(r"""
+_ANDROID_SMALL = _lines(r"""
   ;,           ,;
    ';,.-----.,;'
   ,'           ',
