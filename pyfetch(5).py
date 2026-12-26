@@ -597,6 +597,46 @@ _CACHY_SMALL = _lines(r"""
        .88888888888888888o
 """)
 
+# ── Obarun ─────────────────────────────────────────────────────────────────────
+_OBARUN_BIG = _lines(r"""
+                 ,;::::;
+             ;cooolc;,
+          ,coool;
+        ,loool,
+       loooo;
+     :ooool
+    cooooc            ,:ccc;
+   looooc           :oooooool
+  cooooo          ;oooooooooo,
+ :ooooo;         :ooooooooooo
+ oooooo          oooooooooooc
+:oooooo         :ooooooooool
+loooooo         ;oooooooool
+looooooc        .coooooooc
+cooooooo:           ,;co;
+,ooooooool;       ,:loc
+ cooooooooooooloooooc
+  ;ooooooooooooool;
+    ;looooooolc;
+""")
+
+_OBARUN_SMALL = _lines(r"""
+        JMMMMM    
+      NMMMM         
+     MMMM           
+   YMMM             
+  TMMM         YMM  
+ VMMML       MMMMMM 
+ MMMM       MMMMMMMM
+NMMMM      MMMMMMMMG
+YMMMM      MMMMMMMM 
+XMMMML      MMMMMM  
+ MMMMMM        RM   
+ YMMMMMMMRPYMMMM    
+   MMMMMMMMMMM      
+     MMMMML  
+""")     
+
 # ── ZorinOS ─────────────────────────────────────────────────────────────────────
 _ZORIN_BIG = _lines(r"""
                                                      
@@ -1080,7 +1120,7 @@ _OPENBSD_SMALL = _lines(r"""
     /-_____-\
 """)
 
-# ── NetBSD (small is the classic flag; big is my own scaled version) ─────────
+# ── NetBSD  ─────────────────────────────────────────
 _NETBSD_BIG = _lines(r"""
 \\`-____________,------____
  \\                _,---`  `-_
@@ -1108,7 +1148,7 @@ _NETBSD_SMALL = _lines(r"""
 
 # ── Parabola ──────────────────────────────────────────────────────────────────
 _PARABOLA_BIG = _lines(r"""
-                               `.-.    `.
+                               `.-.    
                    `.`  `:++.   `-+o+.
              `` `:+/. `:+/.   `-+oooo+
         ``-::-.:+/. `:+/.   `-+oooooo+
@@ -1504,6 +1544,7 @@ LOGOS = {
     "netbsd": {"colors": ["208"], "big": _NETBSD_BIG, "small": _NETBSD_SMALL},
     "parabola": {"colors": ["magenta"], "big": _PARABOLA_BIG, "small": _PARABOLA_SMALL},
     "trisquel": {"colors": ["bright_blue"], "big": _TRISQUEL_BIG, "small": _TRISQUEL_SMALL},
+    "obarun": {"colors": ["bright_cyan"], "big": _OBARUN_BIG, "small": _OBARUN_SMALL},
     "exherbo": {"colors": ["blue"], "big": _EXHERBO_BIG, "small": _EXHERBO_SMALL},
     "nobara": {"colors": ["bright_magenta"], "big": _NOBARA_BIG, "small": _NOBARA_SMALL},
     "devuan": {"colors": ["magenta"], "big": _DEVUAN_BIG, "small": _DEVUAN_SMALL},
@@ -1550,6 +1591,7 @@ LOGO_IDS = {
     "almalinux": "rhel", "ol": "rhel",
     "guix": "guix", "guix-system": "guix",
     "chimera": "chimera",
+    "obarun": "obarun",
     "openbsd": "openbsd", "netbsd": "netbsd",
     "parabola": "parabola",
     "trisquel": "trisquel",
