@@ -308,26 +308,26 @@ def _hilite(lines, spans):
 
 # ── Ubuntu ───────────────────────────────────────────────────────────────────
 _UBUNTU_BIG = _lines(r"""
-            .-/+oossssoo+/-.
-        `:+ssssssssssssssssss+:`
-      -+ssssssssssssssssssssssss+-
-    .osssssssssssssssss      sssso.
-   /sssssssssss               ssssss/
-  +sssssssss                 ssssssss+
- /ssssssss                    ssssssss/
-.ssssssss      ssssssssss      ssssssss.
-+ssss        sssssssssssss      ssssssss+
-oss         sssssssssssssss     ssssssso
-oss          ssssssssssssss     ssssssso
-+ssss         ssssssssssss      sssssss+
-.ssssssss      ssssssssss      ssssssss.
- /ssssssss                    ssssssss/
-  +sssssssss                  ssssssss+
-   /ssssssssssssssssss        ssssss/
-    .ossssssssssssssssss      sssso.
-      -+sssssssssssssssssyyyssss+-
-        `:+ssssssssssssssssss+:`
-            .-/+oossssoo+/-.
+                             ....
+              ..,:clooo:  .:looooo:.
+           .;looooooooc  .oooooooooo'
+        .;looooool:,''.  :ooooooooooc
+       ;looool;.         'oooooooooo,
+      ;clool'             .cooooooc.  ,,
+         ...                ......  .:oo,
+  .;clol:,.                        .loooo'
+ :ooooooooo,                        'ooool
+'ooooooooooo.                        loooo.
+'ooooooooool                         coooo.
+ ,loooooooc.                        .loooo.
+   .,;;;'.                          .ooooc
+       ...                         ,ooool.
+    .cooooc.              ..',,'.  .cooo.
+      ;ooooo:.           ;oooooooc.  :l.
+       .coooooc,..      coooooooooo.
+         .:ooooooolc:. .ooooooooooo'
+           .':loooooo;  ,oooooooooc
+               ..';::cc' .;loooo:'
 """)
 
 _UBUNTU_SMALL = _lines(r"""
