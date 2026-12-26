@@ -1390,7 +1390,7 @@ def _colorize_chimera(logo_lines, accent_chars="cCoO0"):
             row.append(f"\x1b[38;2;{r};{g};{b}m{ch}{_CHIMERA_RESET}")
         colored.append("".join(row))
 
-    return "\n".join(colored) if as_str else colored
+    return "\n".join(colored) if as_str else colored<<
 
 
 _CHIMERA_BIG_COLOR = _colorize_chimera(_CHIMERA_BIG)
