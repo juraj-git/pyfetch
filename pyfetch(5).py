@@ -313,7 +313,7 @@ _UBUNTU_BIG = _lines(r"""
            .;looooooooc  .oooooooooo'
         .;looooool:,''.  :ooooooooooc
        ;looool;.         'oooooooooo,
-      ;clool'             .cooooooc.  ,,
+      ;clool'             .cooooooc.  o'
          ...                ......  .:oo,
   .;clol:,.                        .loooo'
  :ooooooooo,                        'ooool
