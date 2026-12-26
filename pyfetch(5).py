@@ -1369,7 +1369,7 @@ def _colorize_chimera(logo_lines, accent_chars="cCoO0"):
      w = max(len(line) for line in lines)
      colored = []
 
-     for y, line in enumerate(lines):
+    for y, line in enumerate(lines):
          top = y < h / 2
          row = []
          for x, ch in enumerate(line):
