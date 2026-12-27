@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """pyfetch - a fast, customizable system information tool written in pure Python.
 
-No third-party dependencies. Works best on Linux, with basic macOS/Windows support.
-
     pyfetch                      show system info
     pyfetch --gen-config         write a default config to ~/.config/pyfetch/config.jsonc
     pyfetch --logo arch --size small
@@ -443,7 +441,7 @@ _MINT_SMALL = _lines(r"""
   \_________/
 """)
 
-# ── Gentoo ───────────────────────────────────────────────────────────────────
+# ── Gentoo ─────────────────────────────────────────────────────────────
 _GENTOO_BIG = _lines(r"""
          -/oyddmdhs+:.
      -odNMMMMMMMMNNmhy+-`
