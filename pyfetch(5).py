@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pyfetch - a fast, customizable system information tool written in pure Python.
+"""pyfetch is a fast, customizable system information tool written in python.
 
     pyfetch                      show system info
     pyfetch --gen-config         write a default config to ~/.config/pyfetch/config.jsonc
