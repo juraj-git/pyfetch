@@ -24,9 +24,7 @@ from pathlib import Path
 
 __version__ = "1.0.0"
 
-# ──────────────────────────────────────────────────────────────────────────────
 # Default configuration (also what --gen-config writes). JSON with comments.
-# ──────────────────────────────────────────────────────────────────────────────
 
 DEFAULT_CONFIG = """{
   // pyfetch configuration. // and /* */ comments and trailing commas are allowed.
@@ -107,9 +105,7 @@ DEFAULT_CONFIG = """{
 }
 """
 
-# ──────────────────────────────────────────────────────────────────────────────
 # Colors
-# ──────────────────────────────────────────────────────────────────────────────
 
 ANSI_RE = re.compile(r"\x1b\[[0-9;]*m")
 COLOR_NAMES = {"black": 0, "red": 1, "green": 2, "yellow": 3,
@@ -154,9 +150,7 @@ class Painter:
         return f"{code}{text}{RESET}" if code else text
 
 
-# ──────────────────────────────────────────────────────────────────────────────
 # Logos. $1..$9 switch to the n-th palette color; lines without a marker use $1.
-# ──────────────────────────────────────────────────────────────────────────────
 
 def _lines(block):
     return block.strip("\n").split("\n")
@@ -1774,9 +1768,8 @@ def duration(seconds):
     return ", ".join(parts)
 
 
-# ──────────────────────────────────────────────────────────────────────────────
 # Modules. Each takes its config dict and returns a dict of fields, or None to skip.
-# ──────────────────────────────────────────────────────────────────────────────
+
 
 def m_title(spec):
     return {"user": os.environ.get("USER") or os.environ.get("USERNAME") or "user",
@@ -2231,9 +2224,8 @@ def load_config(path):
     return cfg
 
 
-# ──────────────────────────────────────────────────────────────────────────────
 # Rendering
-# ──────────────────────────────────────────────────────────────────────────────
+
 
 def visible_len(s):
     return len(ANSI_RE.sub("", s))
