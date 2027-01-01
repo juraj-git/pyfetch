@@ -24,7 +24,7 @@ from pathlib import Path
 
 __version__ = "1.0.0"
 
-# Default configuration (also what --gen-config writes). JSON with comments.
+# Default config, what --gen-config writes, JSON with comments.
 
 DEFAULT_CONFIG = """{
   // pyfetch configuration. // and /* */ comments and trailing commas are allowed.
